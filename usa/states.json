@@ -1,0 +1,352 @@
+[
+ {
+  "code": "AL",
+  "name": "Alabama",
+  "capital": "Montgomery",
+  "row": 6,
+  "col": 7
+ },
+ {
+  "code": "AK",
+  "name": "Alaska",
+  "capital": "Juneau",
+  "row": 0,
+  "col": 0
+ },
+ {
+  "code": "AZ",
+  "name": "Arizona",
+  "capital": "Phoenix",
+  "row": 5,
+  "col": 1
+ },
+ {
+  "code": "AR",
+  "name": "Arkansas",
+  "capital": "Little Rock",
+  "row": 5,
+  "col": 5
+ },
+ {
+  "code": "CA",
+  "name": "California",
+  "capital": "Sacramento",
+  "row": 4,
+  "col": 0
+ },
+ {
+  "code": "CO",
+  "name": "Colorado",
+  "capital": "Denver",
+  "row": 4,
+  "col": 2
+ },
+ {
+  "code": "CT",
+  "name": "Connecticut",
+  "capital": "Hartford",
+  "row": 3,
+  "col": 10
+ },
+ {
+  "code": "DE",
+  "name": "Delaware",
+  "capital": "Dover",
+  "row": 5,
+  "col": 10
+ },
+ {
+  "code": "FL",
+  "name": "Florida",
+  "capital": "Tallahassee",
+  "row": 7,
+  "col": 8
+ },
+ {
+  "code": "GA",
+  "name": "Georgia",
+  "capital": "Atlanta",
+  "row": 6,
+  "col": 8
+ },
+ {
+  "code": "HI",
+  "name": "Hawaii",
+  "capital": "Honolulu",
+  "row": 7,
+  "col": 0
+ },
+ {
+  "code": "ID",
+  "name": "Idaho",
+  "capital": "Boise",
+  "row": 2,
+  "col": 1
+ },
+ {
+  "code": "IL",
+  "name": "Illinois",
+  "capital": "Springfield",
+  "row": 3,
+  "col": 6
+ },
+ {
+  "code": "IN",
+  "name": "Indiana",
+  "capital": "Indianapolis",
+  "row": 3,
+  "col": 7
+ },
+ {
+  "code": "IA",
+  "name": "Iowa",
+  "capital": "Des Moines",
+  "row": 3,
+  "col": 5
+ },
+ {
+  "code": "KS",
+  "name": "Kansas",
+  "capital": "Topeka",
+  "row": 4,
+  "col": 4
+ },
+ {
+  "code": "KY",
+  "name": "Kentucky",
+  "capital": "Frankfort",
+  "row": 4,
+  "col": 7
+ },
+ {
+  "code": "LA",
+  "name": "Louisiana",
+  "capital": "Baton Rouge",
+  "row": 6,
+  "col": 5
+ },
+ {
+  "code": "ME",
+  "name": "Maine",
+  "capital": "Augusta",
+  "row": 0,
+  "col": 11
+ },
+ {
+  "code": "MD",
+  "name": "Maryland",
+  "capital": "Annapolis",
+  "row": 4,
+  "col": 9
+ },
+ {
+  "code": "MA",
+  "name": "Massachusetts",
+  "capital": "Boston",
+  "row": 2,
+  "col": 10
+ },
+ {
+  "code": "MI",
+  "name": "Michigan",
+  "capital": "Lansing",
+  "row": 2,
+  "col": 7
+ },
+ {
+  "code": "MN",
+  "name": "Minnesota",
+  "capital": "Saint Paul",
+  "row": 2,
+  "col": 5
+ },
+ {
+  "code": "MS",
+  "name": "Mississippi",
+  "capital": "Jackson",
+  "row": 6,
+  "col": 6
+ },
+ {
+  "code": "MO",
+  "name": "Missouri",
+  "capital": "Jefferson City",
+  "row": 4,
+  "col": 5
+ },
+ {
+  "code": "MT",
+  "name": "Montana",
+  "capital": "Helena",
+  "row": 1,
+  "col": 2
+ },
+ {
+  "code": "NE",
+  "name": "Nebraska",
+  "capital": "Lincoln",
+  "row": 3,
+  "col": 4
+ },
+ {
+  "code": "NV",
+  "name": "Nevada",
+  "capital": "Carson City",
+  "row": 3,
+  "col": 1
+ },
+ {
+  "code": "NH",
+  "name": "New Hampshire",
+  "capital": "Concord",
+  "row": 1,
+  "col": 11
+ },
+ {
+  "code": "NJ",
+  "name": "New Jersey",
+  "capital": "Trenton",
+  "row": 4,
+  "col": 10
+ },
+ {
+  "code": "NM",
+  "name": "New Mexico",
+  "capital": "Santa Fe",
+  "row": 5,
+  "col": 2
+ },
+ {
+  "code": "NY",
+  "name": "New York",
+  "capital": "Albany",
+  "row": 2,
+  "col": 9
+ },
+ {
+  "code": "NC",
+  "name": "North Carolina",
+  "capital": "Raleigh",
+  "row": 5,
+  "col": 9
+ },
+ {
+  "code": "ND",
+  "name": "North Dakota",
+  "capital": "Bismarck",
+  "row": 1,
+  "col": 4
+ },
+ {
+  "code": "OH",
+  "name": "Ohio",
+  "capital": "Columbus",
+  "row": 3,
+  "col": 8
+ },
+ {
+  "code": "OK",
+  "name": "Oklahoma",
+  "capital": "Oklahoma City",
+  "row": 5,
+  "col": 4
+ },
+ {
+  "code": "OR",
+  "name": "Oregon",
+  "capital": "Salem",
+  "row": 2,
+  "col": 0
+ },
+ {
+  "code": "PA",
+  "name": "Pennsylvania",
+  "capital": "Harrisburg",
+  "row": 3,
+  "col": 9
+ },
+ {
+  "code": "RI",
+  "name": "Rhode Island",
+  "capital": "Providence",
+  "row": 3,
+  "col": 11
+ },
+ {
+  "code": "SC",
+  "name": "South Carolina",
+  "capital": "Columbia",
+  "row": 6,
+  "col": 9
+ },
+ {
+  "code": "SD",
+  "name": "South Dakota",
+  "capital": "Pierre",
+  "row": 2,
+  "col": 4
+ },
+ {
+  "code": "TN",
+  "name": "Tennessee",
+  "capital": "Nashville",
+  "row": 5,
+  "col": 7
+ },
+ {
+  "code": "TX",
+  "name": "Texas",
+  "capital": "Austin",
+  "row": 6,
+  "col": 4
+ },
+ {
+  "code": "UT",
+  "name": "Utah",
+  "capital": "Salt Lake City",
+  "row": 4,
+  "col": 1
+ },
+ {
+  "code": "VT",
+  "name": "Vermont",
+  "capital": "Montpelier",
+  "row": 1,
+  "col": 10
+ },
+ {
+  "code": "VA",
+  "name": "Virginia",
+  "capital": "Richmond",
+  "row": 5,
+  "col": 8
+ },
+ {
+  "code": "WA",
+  "name": "Washington",
+  "capital": "Olympia",
+  "row": 1,
+  "col": 0
+ },
+ {
+  "code": "WV",
+  "name": "West Virginia",
+  "capital": "Charleston",
+  "row": 4,
+  "col": 8
+ },
+ {
+  "code": "WI",
+  "name": "Wisconsin",
+  "capital": "Madison",
+  "row": 2,
+  "col": 6
+ },
+ {
+  "code": "WY",
+  "name": "Wyoming",
+  "capital": "Cheyenne",
+  "row": 3,
+  "col": 2
+ }
+]
