@@ -1,0 +1,1 @@
+const {execFileSync}=require('node:child_process');for(const f of ['server.js','tests/server.test.js','scripts/check-syntax.js'])execFileSync(process.execPath,['--check',f],{stdio:'inherit'});
