@@ -6,15 +6,15 @@
 <title>United States of America</title>
 <style>
   body { font-family: system-ui, sans-serif; margin: 0; padding: 1rem; background: #0b1f44; color: #fff; text-align: center; }
-  #map { display: grid; grid-template-columns: repeat(12, minmax(0, 56px)); grid-auto-rows: 56px; gap: 4px; justify-content: center; margin: 1rem auto; }
-  .state { border: 0; border-radius: 6px; background: #3c6ecf; color: #fff; font-weight: 700; cursor: pointer; }
+  #map { display: grid; grid-template-columns: repeat(12, minmax(0, 56px)); grid-auto-rows: minmax(0, 56px); max-width: 100%; gap: 4px; justify-content: center; margin: 1rem auto; }
+  .state { aspect-ratio: 1; padding: 0; font-size: clamp(.6rem, 2.5vw, 1rem); border: 0; border-radius: 6px; background: #3c6ecf; color: #fff; font-weight: 700; cursor: pointer; }
   .state:hover, .state:focus, .state.active { background: #bf0a30; outline: 2px solid #fff; }
   #info { min-height: 3rem; font-size: 1.2rem; }
 </style>
 </head>
 <body>
 <h1>United States of America</h1>
-<div id="info">Select a state</div>
+<div id="info" role="status" aria-live="polite">Select a state</div>
 <div id="map"></div>
 <script src="states.js"></script>
 <script>
@@ -26,12 +26,15 @@
     b.className = "state";
     b.textContent = s.code;
     b.title = s.name;
+    b.setAttribute("aria-label", s.name);
+    b.setAttribute("aria-pressed", "false");
     b.style.gridRow = s.row + 1;
     b.style.gridColumn = s.col + 1;
     b.onclick = () => {
-      if (active) active.classList.remove("active");
+      if (active) { active.classList.remove("active"); active.setAttribute("aria-pressed", "false"); }
       active = b;
       b.classList.add("active");
+      b.setAttribute("aria-pressed", "true");
       info.textContent = `${s.name} — capital: ${s.capital}`;
     };
     map.appendChild(b);
