@@ -9,6 +9,14 @@
   #map { display: grid; grid-template-columns: repeat(12, minmax(0, 56px)); grid-auto-rows: minmax(0, 56px); max-width: 100%; gap: 4px; justify-content: center; margin: 1rem auto; }
   .state { aspect-ratio: 1; padding: 0; font-size: clamp(.6rem, 2.5vw, 1rem); border: 0; border-radius: 6px; background: #3c6ecf; color: #fff; font-weight: 700; cursor: pointer; }
   .state:hover, .state:focus, .state.active { background: #bf0a30; outline: 2px solid #fff; }
+  .state.northeast { background: #2a9d8f; }
+  .state.midwest { background: #e9a23b; color: #111; }
+  .state.south { background: #8e5bd0; }
+  .state.west { background: #3c6ecf; }
+  .state.pacific { background: #d1495b; }
+  .state:hover, .state:focus, .state.active { background: #bf0a30; color: #fff; }
+  #legend { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin: 1rem 0; }
+  .swatch { display: inline-block; width: 1rem; height: 1rem; border-radius: 3px; vertical-align: middle; margin-right: .4rem; }
   #info { min-height: 3rem; font-size: 1.2rem; }
 </style>
 </head>
@@ -16,14 +24,30 @@
 <h1>United States of America</h1>
 <div id="info" role="status" aria-live="polite">Select a state</div>
 <div id="map"></div>
+<div id="legend"></div>
 <script src="states.js"></script>
 <script>
   const map = document.getElementById("map");
   const info = document.getElementById("info");
+  const REGIONS = {
+    northeast: ["Northeast", "#2a9d8f", "CT ME MA NH RI VT NJ NY PA"],
+    midwest: ["Midwest", "#e9a23b", "IL IN MI OH WI IA KS MN MO NE ND SD"],
+    south: ["South", "#8e5bd0", "DE FL GA MD NC SC VA WV AL KY MS TN AR LA OK TX DC"],
+    west: ["West", "#3c6ecf", "AZ CO ID MT NV NM UT WY"],
+    pacific: ["Pacific", "#d1495b", "AK CA HI OR WA"],
+  };
+  const regionOf = {};
+  const legend = document.getElementById("legend");
+  for (const [key, [label, color, codes]] of Object.entries(REGIONS)) {
+    codes.split(" ").forEach(c => regionOf[c] = key);
+    const item = document.createElement("span");
+    item.innerHTML = `<span class="swatch" style="background:${color}"></span>${label}`;
+    legend.appendChild(item);
+  }
   let active;
   for (const s of window.STATES) {
     const b = document.createElement("button");
-    b.className = "state";
+    b.className = "state " + regionOf[s.code];
     b.textContent = s.code;
     b.title = s.name;
     b.setAttribute("aria-label", s.name);
@@ -35,7 +59,7 @@
       active = b;
       b.classList.add("active");
       b.setAttribute("aria-pressed", "true");
-      info.textContent = `${s.name} — capital: ${s.capital}`;
+      info.textContent = `${s.name} — capital: ${s.capital} (${REGIONS[regionOf[s.code]][0]})`;
     };
     map.appendChild(b);
   }
